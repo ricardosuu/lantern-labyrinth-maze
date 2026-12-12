@@ -1,0 +1,28 @@
+/* Lantern Labyrinth page shell: dark stone backdrop, centred board. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  min-height: 100vh;
+  background: radial-gradient(1200px 700px at 50% 30%, #2a2140 0%, #171126 55%, #0d0918 100%);
+  color: #f3e5c3;
+  font-family: Georgia, 'Times New Roman', serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#stage { text-align: center; padding: 10px; }
+#board {
+  width: min(1280px, 98vw);
+  height: auto;
+  border: 3px solid #6b5322;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.65), 0 0 90px rgba(255, 176, 66, 0.14);
+  background: #141021;
+  cursor: pointer;
+}
+#hint {
+  margin: 8px 0 0;
+  font-size: 15px;
+  letter-spacing: 0.04em;
+  color: #cbb98a;
+}
